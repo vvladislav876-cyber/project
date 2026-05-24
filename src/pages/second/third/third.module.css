@@ -1,0 +1,42 @@
+.page{
+    width: 1920px;
+    height: 759px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-left: 185px;
+}
+
+
+.pageLeft{
+    width: 697px;
+    height: 294px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.pageLeft h2{
+    font-size: 72px;
+    font-weight: 700;
+    color: white;
+}
+.pageLeft p{
+    font-size: 18px;
+    color: white;
+
+}
+.pageLeft button{
+    width: 171px;
+    height: 63px;
+    background: #4F9CF9;
+    color: white;
+    font-size: 18px;
+    border-radius: 8px;
+}
+.pageRight{
+    width: 686px;
+    height: 479px;
+    background: #C4DEFD;
+    margin-left: 98px;
+}

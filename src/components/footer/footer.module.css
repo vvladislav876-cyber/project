@@ -1,0 +1,66 @@
+.footer{
+    width: 1920px;
+    height: 474px;
+    display: flex;
+    flex-direction: column;
+    padding-left: 185px;
+
+}
+
+.footerTop{
+    width: 1480px;
+    height: 302px;
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+
+}
+.footerInfo{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.component{
+    display: flex;
+    flex-direction: column;
+    width: 205.25px;
+    height: 127px;
+    justify-content: space-between;
+    color: white;
+}
+.dop{
+    width: 259px;
+    height: 182px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+.dop h2{
+    font-size: 28px;
+    font-weight: 700;
+    color: white;
+}
+.dop p{
+    font-size: 16px;
+    color: white;
+}
+.dop button{
+    width: 186px;
+    height: 60px;
+    background: #4F9CF9;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+}
+hr{
+    width: 1480px;
+    color: #2E4E73;
+}
+.footerBottom{
+    display: flex;
+    flex-direction: row;
+    color: white;
+    gap: 60px;
+}

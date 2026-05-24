@@ -1,0 +1,40 @@
+.hero{
+    width: 1480px;
+    height: 549px;
+    margin-top: 140px;
+    margin-left: 185px;
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+.image{
+    height: 100%;
+    background: #C4DEFD;
+    width: 824px;
+
+}
+.info h2{
+    font-size: 64px;
+    font-weight: 700;
+    color: white;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 24px;
+
+}
+.info p{
+color: white;
+font-size: 18px;
+}
+.info button{
+    width: 219px;
+    height: 63px;
+    background: #4F9CF9 ;
+    color: white;
+    border-radius: 8px;
+}

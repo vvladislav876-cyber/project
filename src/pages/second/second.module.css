@@ -1,0 +1,86 @@
+.page{
+    height: 1588px;
+    width: 1920px;
+    padding-left: 185px;
+    background: white;
+    margin-top: 140px;
+    padding-left: 185px;
+    padding-top: 140px;
+   
+
+    
+}
+.top{
+    height: 547px;
+    
+    width: 1480px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.topLeft{
+    width: 672px;
+    height: 411px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.topLeft h2{
+    font-size: 72px;
+    font-weight: 700;
+
+}
+.topLeft p{
+    font-size: 18px;
+
+}
+.topLeft button{
+    width: 201px;
+    height: 63px;
+    color: white;
+    background: #4F9CF9;
+    border-radius: 8px;
+}
+.topRight{
+    background: #C4DEFD;
+    width: 748px;
+    height: 547px;
+}
+.bottom{
+    width: 1480px;
+    height: 661px;
+    
+    margin-top: 100px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.bottomLeft{
+    width: 710px;
+    height: 661px;
+    
+}
+.bottomRight{
+    width: 670px;
+    height: 294px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-left: 114px;
+}
+.bottomRight h2{
+    font-size: 72px;
+    font-weight: 700;
+}
+.bottomRight p{
+    font-size: 18px;
+}
+.bottomRight button{
+    width: 186px;
+    height: 63px;
+    background: #4F9CF9;
+    border-radius: 8px;
+    color: white;
+    font-size: 18px;
+}
